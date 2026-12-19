@@ -50,7 +50,7 @@ RUN apt-get update && apt-get install --no-install-recommends nano wget curl lua
 COPY --from=buildstage /aq2server /aq2server
 # Copy and set entrypoint
 COPY entrypoint.sh /aq2server
-ENTRYPOINT /aq2server/entrypoint.sh
+ENTRYPOINT ["/aq2server/entrypoint.sh"]
 
 # Maps and skins
 COPY fullmaplist.ini /aq2server/action/
