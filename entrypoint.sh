@@ -230,6 +230,7 @@ echo "set sv_reserved_slots $SV_RESERVED_SLOTS" >> /aq2server/action/Docker.cfg
 echo "set sv_fps $SV_FPS" >> /aq2server/action/Docker.cfg
 echo "set warmup $WARMUP" >> /aq2server/action/Docker.cfg
 echo "set warmup_bots $WARMUP_BOTS" >> /aq2server/action/Docker.cfg
+echo "set warmup_unready $WARMUP_UNREADY" >> /aq2server/action/Docker.cfg
 echo "set use_newscore $USE_NEWSCORE" >> /aq2server/action/Docker.cfg
 echo "set skipmotd $SKIPMOTD" >> /aq2server/action/Docker.cfg
 echo "set motd_time $MOTD_TIME" >> /aq2server/action/Docker.cfg
@@ -358,8 +359,16 @@ echo "set mm_adminpwd $MM_ADMINPWD" >> /aq2server/action/Docker.cfg
 echo "set mm_allowlock $MM_ALLOWLOCK" >> /aq2server/action/Docker.cfg
 echo "set mm_allowcount $MM_ALLOWCOUNT" >> /aq2server/action/Docker.cfg
 echo "set mm_pausetime $MM_PAUSETIME" >> /aq2server/action/Docker.cfg
+echo "set mm_timeoutcount $MM_TIMEOUTCOUNT" >> /aq2server/action/Docker.cfg
+echo "set mm_timeouttime $MM_TIMEOUTTIME" >> /aq2server/action/Docker.cfg
+echo "set mm_carryover $MM_CARRYOVER" >> /aq2server/action/Docker.cfg
+echo "set use_forfeit $USE_FORFEIT" >> /aq2server/action/Docker.cfg
+echo "set forfeit_abandon_time $FORFEIT_ABANDON_TIME" >> /aq2server/action/Docker.cfg
 echo "set true_hitbox $TRUE_HITBOX" >> /aq2server/action/Docker.cfg
 echo "set use_killcounts $USE_KILLCOUNTS" >> /aq2server/action/Docker.cfg
+echo "set use_truedmg $USE_TRUEDMG" >> /aq2server/action/Docker.cfg
+echo "set assist_mindmg $ASSIST_MINDMG" >> /aq2server/action/Docker.cfg
+echo "set assist_msg $ASSIST_MSG" >> /aq2server/action/Docker.cfg
 echo "set hearall $HEARALL" >> /aq2server/action/Docker.cfg
 echo "set silentwalk $SILENTWALK" >> /aq2server/action/Docker.cfg
 echo "set printrules $PRINTRULES" >> /aq2server/action/Docker.cfg
@@ -513,6 +522,14 @@ echo "set mvd_snaps $MVD_SNAPS" >> /aq2server/action/Docker.cfg
 echo "set sv_mvd_nomsgs $SV_MVD_NOMSGS" >> /aq2server/action/Docker.cfg
 echo "set sv_mvd_nogun $SV_MVD_NOGUN" >> /aq2server/action/Docker.cfg
 echo 'alias mvdrec "say MVD recording started: ${com_date}_${com_time}_${mapname}.mvd2; mvdrecord -z ${com_date}_${com_time}_${mapname}"' >> /aq2server/action/Docker.cfg
+
+# Stats feed (in MVD demos)
+echo "set stats_feed $STATS_FEED" >> /aq2server/action/Docker.cfg
+echo "set stats_live_ms $STATS_LIVE_MS" >> /aq2server/action/Docker.cfg
+
+# Aimlog
+echo "set sv_aimlog $SV_AIMLOG" >> /aq2server/action/Docker.cfg
+echo "set sv_aimlog_dir \"$SV_AIMLOG_DIR\"" >> /aq2server/action/Docker.cfg
 
 # Antilag
 echo "set sv_antilag $SV_ANTILAG" >> /aq2server/action/Docker.cfg
