@@ -2,7 +2,7 @@ NIGHTWATCH
 A harbour map for Action Quake 2, 30 December 2026
 
 Map      nightwatch
-Author   Scaramanga
+Author   Ralle
 Players  about 4 vs 4 or 5 vs 5 in teamplay, 8 starts, deathmatch too
 
 INSTALL
@@ -19,6 +19,8 @@ The map is made for the full pictures (JPG and PNG). They are on by default. If 
 walls look coarse, type   r_override_textures 1; r_texture_overrides -1   and load the
 map again. The .wal files are only a spare for players who prefer them.
 Older computers: gl_picmip 1 takes about a quarter of the graphics memory.
+For the best fps type   gl_novis 0   and load the map again: then only the parts of the
+map you can see are drawn. AQtion on Steam starts with gl_novis 1, which draws them all.
 The map needs a client that reads the newer light format (AQtion, AQtion Unlimited,
 q2pro of the last years). The original Quake II program cannot load it.
 
